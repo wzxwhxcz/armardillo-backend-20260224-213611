@@ -1,0 +1,15 @@
+.git
+.gitignore
+.idea
+.gradle
+**/.gradle
+**/build
+runtime-libs
+backend-run*.log
+backend-run*.err.log
+Ultima.log
+*.iml
+*.tmp
+docker/mysql/data
+docker/mysql/log
+*.md
